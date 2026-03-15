@@ -1,0 +1,6 @@
+2025-10-31; UBER BV; -Rs312.50; travel
+2025-10-31; Swiggy; -1,249.00
+2025-10-30; Amazon.in; -Rs2,499
+2025-10-30; Refund-Amazon; +Rs300.00
+# comment
+2025-10-29; Metro Cards; -75

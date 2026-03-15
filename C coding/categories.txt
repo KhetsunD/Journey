@@ -1,0 +1,4 @@
+uber,travel
+swiggy,food
+amazon,shopping
+metro,transport
